@@ -1,0 +1,10 @@
+LEVEL 2027 / 05ABC + 06 · private production review
+The working game archive supplied by Jarvis, SHA256 5bb60095713d959d2c5e989f13f5dc90940923fe751365574b948d2b6c62b1c8.
+Characters, menus and game scenes derive from the supplied LEVEL v6 project and private user reference pack. No public distribution rights asserted for cameos. New high-resolution restaurant portraits, food, flight creature and geography texture plates made with ImageGen. Game V6 supplied the hall, arch, volcanic landscape and guide art. The previous 04 project supplied Alex's rig. Fonts Manrope and Playfair Display, SIL OFL.
+Audio
+05A: Original supplied episode 04 ambience (music and crickets) under arch. Original Calm Orbit supplied by Jarvis and present in LEVEL v6 for 05A / 05B / 05C. 06 uses level-2027-hyperflight.mp3 from the supplied V6 game. No third-party music fetched, no vocals.
+CC0 source credits from the 04 project
+Music: Iremos Forest Theme Loop by beardalaxy, author upload https://opengameart.org/content/iremos-forest-theme-loop — CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Sound: Crickets Ambient Noise (Loopable) by Wolfgang_, author upload https://opengameart.org/content/crickets-ambient-noise-loopable — CC0 1.0.
+sfx/480405.mp3 https://freesound.org/people/craigsmith/sounds/480405/
+Craigsmith CC0 gravel footsteps from the supplied 04 project, HQ MP3 preview only. Bowl, glassware, breeze, quiet room, portal, wing beats, volcanic rumble and landing effects designed procedurally for this edit. They are not location recordings. No synthesized dialogue. 48 kHz stereo master and separate SFX WAVs. No independent copyright clearance beyond the supplied credits. Private review only.

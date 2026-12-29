@@ -1,0 +1,8 @@
+LEVEL 2027 • 07A–C • private review
+Original V12 supplied game. Private artwork, front goat, winter square, Iceland and lava/island backgrounds captured via local game renderer with UI hidden. Separate custom mountain, side goat, cliff and tropical beach textures. Animated triangle surfaces with relief and articulation, atmospheric layers, geometric parachute and lines. Hybrid compositing, no full 360° animal rig or fluid simulation.
+Goat bleats, 07C: Single Goat Bleating 2x by Kinoton (CC0 1.0), https://freesound.org/people/Kinoton/sounds/581240/
+HQ preview https://cdn.freesound.org/previews/581/581240_2247456-hq.mp3
+License https://creativecommons.org/publicdomain/zero/1.0/
+Envelope drives jaw only. No TTS or synthesized animal voice.
+Hooves, wind, air rush, volcano, fabric and magical accents: original procedural sound design for these clips in sound.py. These are effects, not field recordings.
+Music: user-supplied game versions of chapter-frost.mp3 (07A) and level-2027-calm-orbit.mp3 (07B/C), original project instrumentals. See game credits. Embedded stereo 48 kHz AAC. Standalone PCM 48 kHz mix and SFX.

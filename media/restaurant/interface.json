@@ -1,0 +1,26 @@
+{
+ "build": "5bb60095713d959d2c5e989f13f5dc90940923fe751365574b948d2b6c62b1c8",
+ "language": "ru",
+ "afterKnots": {
+   "lines": [
+    {"speaker":"Шрэк","text":"Ну вот. Сам разобрался, без наших гениальных советов.","reuseFinalReaction":true},
+    {"speaker":"По","text":"Погоди, а как же пельмешки?","draft":true},
+    {"speaker":"Алекс","text":"Сначала загляну за арку.","draft":true}
+   ],
+   "choices": ["Спасибо, друзья","И без вашей помощи справился бы"],
+   "bothLeadTo":"05A"
+ },
+ "afterClip": {
+   "05A":{"speaker":"Инвесторы","text":"Ну, Алекс, ты проделал большой путь! Так давай же проверим, что у тебя в итоге за кулинарные шедевры получились!","state":0},
+   "05B":{"speaker":"Критик","text":"Ну что, вы готовы к звезде Мишлен?","state":1},
+   "05C":{"speaker":"Боб","text":"Если тебе удастся накормить меня и моего большого друга, я смогу подсказать, где ты сможешь найти все, что тебе понадобится в 2027 году.","state":2},
+   "06":{"chapterIndex":5,"showFrostAfterEnded":true}
+ },
+ "files":{"statePlate":"art/{PC|Mobile}{0|1|2}.webp","actors":["investorLeft","investorCentre","investorRight","critic","bob","dragon"],"dishes":["Стейк","Лосось","Осьминог","Гребешки","Шоколадный торт","Равиоли","Лобстер","Утка","Павлова"],"alexOnly":2},
+ "units":"centres, sizes and spacing as fractions of viewport dimensions unless marked px",
+ "PC":{"width":1920,"height":1080,"targetsX":[0.222,0.5,0.778],"targetY":0.638,"targetWidth":0.18,"alex":[0.0724,0.637,0.119],"beltY":0.843,"pitch":0.17135,"dishWidth":0.1167,"tableY":0.536},
+ "Mobile":{"width":1080,"height":1920,"targetsX":[0.178,0.5,0.822],"targetY":0.55,"targetWidth":0.31,"alex":[0.5,0.936,0.3176],"beltY":0.77,"pitch":0.38056,"dishWidth":0.273,"tableY":0.478},
+ "critic":{"timingY":0.641,"windowHalfWidthOfBar":0.11,"barWidth":[0.49,0.81],"plate":[0.5,0.801],"demoOnly":true},
+ "duo":{"targetsX":[0.32,0.72],"targetY":0.594,"dishesY":0.852,"illustrativeStates":[2,3]},
+ "tutorial":{"label":"Перенеси блюдо в золотой круг","afterMs":240,"loopMs":1350,"dismissOn":"dragstart | select | skip","keyboard":"Tab / Enter","tapAlternative":"Выбери блюдо, затем место подачи","reducedMotion":"static arrow","minHitCssPx":44,"pauseBeltWhileDragging":true}
+}

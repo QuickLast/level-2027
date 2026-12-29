@@ -1,0 +1,9 @@
+LEVEL 2027 — Magic Arch ambience
+Music: Iremos Forest Theme Loop by beardalaxy, author upload https://opengameart.org/content/iremos-forest-theme-loop — CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Sound: Crickets Ambient Noise (Loopable) by Wolfgang_, author upload https://opengameart.org/content/crickets-ambient-noise-loopable — CC0 1.0.
+Both original source pages verified to display CC0 and exact author; supplied source recordings in folder. Music itself not recreated; crossfade, volume adjustment and mix only. 25.4916 s seamless loop, stereo 44.1 kHz. MP3 peak -5.0 dBFS, mean -19.2 dBFS. Subjective listening not yet verified.
+LEVEL 2027 / 03 • Real Foley, CC0 previews, Freesound. HQ MP3 downloads.
+sfx/323796.mp3 https://freesound.org/people/cedric_villain/sounds/323796/
+sfx/475195.mp3 https://freesound.org/people/Sheyvan/sounds/475195/
+sfx/480405.mp3 https://freesound.org/people/craigsmith/sounds/480405/
+04 • Episode 03 sound library reused. Machine room sound shaped for the portal and filtered air, metal click for suit and gravel steps. No separate field recording of wind. Magic Arch master supplied by Jarvis sha256 66fcac76ecf8c27cea35bfad318e9dc180c296a69c6fa566b6d1e595986b69f4. Offset at handoff 15.000 s, linear gain 0.80. No voice. V5 canvases, Alex and supplied cameo pack for private review only. Manrope font SIL OFL. New texture plates generated for this film. Stylised view of the mosque, not an architectural survey.
